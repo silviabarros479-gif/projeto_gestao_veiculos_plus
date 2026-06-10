@@ -1,0 +1,7 @@
+pymysql
+ttkbootstrap
+matplotlib
+requests
+reportlab
+openpyxl
+pytest
